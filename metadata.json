@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sonora",
+  "description": "All-in-one music and Reels-style vertical streaming app featuring full-length tracks across Hindi, Punjabi, Haryanvi, Bollywood, English, and International genres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
